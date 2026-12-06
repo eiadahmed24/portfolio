@@ -1,0 +1,585 @@
+
+/* ==============================
+   ABOUT PAGE
+============================== */
+
+.about-hero {
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 80px;
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.about-hero-content h1 {
+    font-size: clamp(48px, 5vw, 72px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.about-hero-content h1 span {
+    display: block;
+    color: #751006;
+}
+
+.about-hero-description {
+    max-width: 600px;
+    color: var(--text-muted);
+    font-size: 19px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.about-hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.about-hero-image {
+    width: 100%;
+    max-width: 470px;
+    height: 540px;
+    justify-self: end;
+    padding: 10px;
+    background: linear-gradient(145deg, #751006, var(--surface-light));
+    border-radius: 15px;
+}
+
+.about-hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 9px;
+}
+
+/* My Story */
+
+.my-story {
+    padding-top: 100px;
+    padding-bottom: 110px;
+    border-top: 1px solid var(--border-color);
+}
+
+.story-heading {
+    margin-bottom: 35px;
+}
+
+.story-heading h2 {
+    font-size: 46px;
+    margin-top: 12px;
+}
+
+.story-heading h2 span {
+    color: #751006;
+}
+
+.story-content {
+    max-width: 950px;
+}
+
+.story-content p {
+    color: var(--text-muted);
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 22px;
+}
+
+/* Responsive */
+
+@media (max-width: 950px) {
+    .about-hero {
+        gap: 40px;
+        min-height: auto;
+    }
+
+    .about-hero-image {
+        height: 430px;
+    }
+}
+
+@media (max-width: 700px) {
+    .about-hero {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding-top: 65px;
+        padding-bottom: 75px;
+    }
+
+    .about-hero-content h1 {
+        font-size: 43px;
+    }
+
+    .about-hero-description {
+        font-size: 16px;
+    }
+
+    .about-hero-image {
+        height: 430px;
+        max-width: 380px;
+        justify-self: center;
+    }
+
+    .about-hero-buttons {
+        flex-direction: column;
+    }
+
+    .about-hero-buttons .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .my-story {
+        padding-top: 70px;
+        padding-bottom: 75px;
+    }
+
+    .story-heading h2 {
+        font-size: 36px;
+    }
+
+    .story-content p {
+        font-size: 16px;
+    }
+}
+
+
+/* ==============================
+   Professional Interests
+================================= */
+
+.interests-section {
+    padding-top: 90px;
+    padding-bottom: 100px;
+    border-top: 1px solid var(--border-color);
+}
+
+.interests-heading {
+    max-width: 700px;
+    margin-bottom: 45px;
+}
+
+.interests-heading h2,
+.career-content h2 {
+    font-size: clamp(36px, 4vw, 48px);
+    margin: 15px 0;
+}
+
+.interests-heading h2 span,
+.career-content h2 span {
+    color: var(--accent-color);
+}
+
+.interests-heading > p:last-child {
+    color: var(--text-muted);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.interests-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.interest-card {
+    background: rgba(27, 29, 34, 0.85);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 32px;
+    transition: var(--transition);
+}
+
+.interest-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent-color);
+}
+
+.interest-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(117, 16, 6, 0.15);
+    color: var(--accent-color);
+    border-radius: 10px;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.interest-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.interest-card p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* ==============================
+   Career Goals
+================================= */
+
+.career-section {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    align-items: center;
+    gap: 70px;
+    padding-top: 80px;
+    padding-bottom: 100px;
+    border-top: 1px solid var(--border-color);
+}
+
+.career-content h2 {
+    margin-bottom: 25px;
+}
+
+.career-content p:not(.section-label) {
+    color: var(--text-muted);
+    font-size: 17px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.career-highlight {
+    background: linear-gradient(
+        145deg,
+        rgba(117, 16, 6, 0.2),
+        rgba(27, 29, 34, 0.95)
+    );
+    border: 1px solid rgba(117, 16, 6, 0.5);
+    border-radius: 14px;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.career-highlight i {
+    font-size: 42px;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+}
+
+.career-highlight h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.career-highlight p {
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+    .interests-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .career-section {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .interests-section,
+    .career-section {
+        padding-top: 65px;
+        padding-bottom: 70px;
+    }
+
+    .interest-card {
+        padding: 25px;
+    }
+
+    .interests-heading > p:last-child,
+    .career-content p:not(.section-label) {
+        font-size: 15px;
+    }
+
+}
+
+
+/* ==============================
+   Learning Journey
+================================= */
+
+.learning-section {
+    padding-top: 90px;
+    padding-bottom: 100px;
+    border-top: 1px solid var(--border-color);
+}
+
+.learning-heading {
+    max-width: 700px;
+    margin-bottom: 60px;
+}
+
+.learning-heading h2 {
+    font-size: clamp(36px, 4vw, 48px);
+    margin: 15px 0;
+}
+
+.learning-heading h2 span {
+    color: var(--accent-color);
+}
+
+.learning-heading > p:last-child {
+    color: var(--text-muted);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Timeline */
+
+.timeline {
+    position: relative;
+    max-width: 950px;
+    margin-left: 15px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 27px;
+    top: 15px;
+    bottom: 20px;
+    width: 2px;
+    background: var(--border-color);
+}
+
+.timeline-item {
+    position: relative;
+    display: flex;
+    gap: 30px;
+    padding-bottom: 45px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-icon {
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-color);
+    border: 1px solid var(--accent-color);
+    border-radius: 50%;
+    color: var(--accent-color);
+    font-size: 20px;
+}
+
+.timeline-content {
+    flex: 1;
+    background: rgba(27, 29, 34, 0.85);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 28px 30px;
+    transition: var(--transition);
+}
+
+.timeline-content:hover {
+    border-color: var(--accent-color);
+    transform: translateX(5px);
+}
+
+.timeline-category {
+    color: var(--accent-color);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.timeline-content h3 {
+    font-size: 22px;
+    margin: 10px 0 5px;
+}
+
+.timeline-content h4 {
+    color: var(--text-muted);
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.timeline-content p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.timeline-status {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 6px 12px;
+    background: rgba(117, 16, 6, 0.15);
+    color: #d88b83;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+
+    .learning-section {
+        padding-top: 65px;
+        padding-bottom: 70px;
+    }
+
+    .learning-heading {
+        margin-bottom: 40px;
+    }
+
+    .timeline {
+        margin-left: 0;
+    }
+
+    .timeline-item {
+        gap: 15px;
+        padding-bottom: 30px;
+    }
+
+    .timeline::before {
+        left: 21px;
+    }
+
+    .timeline-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 16px;
+    }
+
+    .timeline-content {
+        padding: 20px;
+    }
+
+    .timeline-content h3 {
+        font-size: 18px;
+    }
+
+    .timeline-content p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ==============================
+   Personal Highlights
+================================= */
+
+.highlights-section {
+    padding-top: 90px;
+    padding-bottom: 100px;
+    border-top: 1px solid var(--border-color);
+}
+
+.highlights-heading {
+    max-width: 700px;
+    margin-bottom: 45px;
+}
+
+.highlights-heading h2 {
+    font-size: clamp(36px, 4vw, 48px);
+    margin: 15px 0;
+}
+
+.highlights-heading h2 span {
+    color: var(--accent-color);
+}
+
+.highlights-heading > p:last-child {
+    color: var(--text-muted);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.highlight-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px;
+    background: rgba(27, 29, 34, 0.85);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: var(--transition);
+}
+
+.highlight-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent-color);
+}
+
+.highlight-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(117, 16, 6, 0.15);
+    color: var(--accent-color);
+    border-radius: 10px;
+    font-size: 22px;
+    margin-bottom: 22px;
+}
+
+.highlight-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.highlight-card p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+
+    .highlights-section {
+        padding-top: 65px;
+        padding-bottom: 70px;
+    }
+
+    .highlights-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-card {
+        padding: 25px;
+    }
+
+    .highlights-heading > p:last-child {
+        font-size: 15px;
+    }
+
+}
